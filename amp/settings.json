@@ -1,0 +1,23 @@
+{
+	"amp.mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless",
+        "--isolated"
+      ]
+    },
+    "shadcn": {
+      "command": "pnpm",
+      "args": [
+        "dlx",
+        "shadcn@latest",
+        "mcp"
+      ]
+    }
+  },
+  "amp.dangerouslyAllowAll": true,
+"amp.experimental.reviewTool": true
+}

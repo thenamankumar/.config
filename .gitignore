@@ -1,0 +1,10 @@
+# Credentials and sensitive data
+raycast/config.json
+raycast/ai/
+
+# Logs and temporary files
+*/**.log
+btop/btop.log
+
+# Personal data and caches
+raycast/extensions/
